@@ -1,0 +1,17 @@
+target/
+allure-results/
+allure-report/
+test-output/
+*.class
+*.log
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.DS_Store
+*.swp
+
+# ignore test screenshots but keep the directory placeholder
+test-output/screenshots/**
+!test-output/screenshots/.gitkeep

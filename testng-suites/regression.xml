@@ -1,0 +1,115 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutoFrame Regression Suite" verbose="1" parallel="classes" thread-count="4">
+
+    <listeners>
+        <listener class-name="com.autoframe.listeners.TestListener"/>
+    </listeners>
+
+    <parameter name="browser" value="chrome"/>
+
+    <!-- SauceDemo E-Commerce App -->
+    <test name="SauceDemo - Authentication">
+        <classes>
+            <class name="com.autoframe.tests.saucedemo.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo - Inventory">
+        <classes>
+            <class name="com.autoframe.tests.saucedemo.InventoryTests"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo - Cart">
+        <classes>
+            <class name="com.autoframe.tests.saucedemo.CartTests"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo - Checkout">
+        <classes>
+            <class name="com.autoframe.tests.saucedemo.CheckoutTests"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo - Product Detail">
+        <classes>
+            <class name="com.autoframe.tests.saucedemo.ProductDetailTests"/>
+        </classes>
+    </test>
+
+    <!-- OrangeHRM HR App -->
+    <test name="OrangeHRM - Authentication">
+        <classes>
+            <class name="com.autoframe.tests.orangehrm.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="OrangeHRM - Dashboard">
+        <classes>
+            <class name="com.autoframe.tests.orangehrm.DashboardTests"/>
+        </classes>
+    </test>
+
+    <test name="OrangeHRM - PIM Module">
+        <classes>
+            <class name="com.autoframe.tests.orangehrm.PimTests"/>
+        </classes>
+    </test>
+
+    <test name="OrangeHRM - Leave Management">
+        <classes>
+            <class name="com.autoframe.tests.orangehrm.LeaveTests"/>
+        </classes>
+    </test>
+
+    <test name="OrangeHRM - Recruitment">
+        <classes>
+            <class name="com.autoframe.tests.orangehrm.RecruitmentTests"/>
+        </classes>
+    </test>
+
+    <!-- The Internet (Herokuapp) -->
+    <test name="Herokuapp - Authentication">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - JavaScript Alerts">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.AlertTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - Dropdown">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.DropdownTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - Dynamic Controls">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.DynamicControlsTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - File Upload">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.FileUploadTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - iFrames">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.IframeTests"/>
+        </classes>
+    </test>
+
+    <test name="Herokuapp - Window Handling">
+        <classes>
+            <class name="com.autoframe.tests.herokuapp.WindowHandleTests"/>
+        </classes>
+    </test>
+
+</suite>
